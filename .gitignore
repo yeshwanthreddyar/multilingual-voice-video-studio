@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+.renders/
+.env
+.env.*
+*.py[cod]
+.studio-model
+.setup-transfer/
+footage/*.source.webm
+footage/*.range.webm
+footage/*.preview.mp4
+.video-models/
+.voice-models/
